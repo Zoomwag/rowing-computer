@@ -1,3 +1,7 @@
+# This is the first old version the new one is in the link below
+
+https://github.com/Zoomwag/RowOne
+
 # Rowing Computer
 
 This is my attempt at building a custom rowing computer to help during training and races.
